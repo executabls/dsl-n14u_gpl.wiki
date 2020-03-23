@@ -3,6 +3,10 @@ ASUSWRT Firmware for DSL-N14U - Wiki
 
 The ASUS DSL-N14U ADSL modem router is a 2-in-1 device with a 300Mbit/s data rate, ASUSWRT user interface and a USB port.
 
+## Device picture
+
+![Asus DSL-N14U](https://www.asus.com/media/global/products/aW4W2PRynAYHOUBk/P_setting_fff_1_90_end_500.png)
+
 ## Device specifications
 
 Basic   | Spec Sheet
@@ -19,6 +23,62 @@ Kernel  | Linux 2.6.22.15
 Additional chips | Ralink RT63087N (xdsl)
 Power | AC Input: 100-240V (50-60HZ), DC Output: 12 V/1 A
 
-## Device picture
+## cat /proc/cpuinfo
+```
+system type             : Ralink RT63365 SOC
+processor               : 0
+cpu model               : MIPS 34K V5.5
+BogoMIPS                : 332.59
+wait instruction        : yes
+microsecond timers      : yes
+tlb_entries             : 64
+extra interrupt vector  : yes
+hardware watchpoint     : yes
+ASEs implemented        : mips16 dsp mt
+shadow register sets    : 1
+VCED exceptions         : not available
+VCEI exceptions         : not available
+unaligned accesses      : 10788608
 
-![Asus DSL-N14U](https://www.asus.com/media/global/products/aW4W2PRynAYHOUBk/P_setting_fff_1_90_end_500.png)
+processor               : 1
+cpu model               : MIPS 34K V5.5
+BogoMIPS                : 249.85
+wait instruction        : yes
+microsecond timers      : yes
+tlb_entries             : 64
+extra interrupt vector  : yes
+hardware watchpoint     : yes
+ASEs implemented        : mips16 dsp mt
+shadow register sets    : 1
+VCED exceptions         : not available
+VCEI exceptions         : not available
+unaligned accesses      : 10788608
+
+processor               : 2
+cpu model               : MIPS 34K V5.5
+BogoMIPS                : 249.85
+wait instruction        : yes
+microsecond timers      : yes
+tlb_entries             : 64
+extra interrupt vector  : yes
+hardware watchpoint     : yes
+ASEs implemented        : mips16 dsp mt
+shadow register sets    : 1
+VCED exceptions         : not available
+VCEI exceptions         : not available
+unaligned accesses      : 10788608
+
+processor               : 3
+cpu model               : MIPS 34K V5.5
+BogoMIPS                : 249.03
+wait instruction        : yes
+microsecond timers      : yes
+tlb_entries             : 64
+extra interrupt vector  : yes
+hardware watchpoint     : yes
+ASEs implemented        : mips16 dsp mt
+shadow register sets    : 1
+VCED exceptions         : not available
+VCEI exceptions         : not available
+unaligned accesses      : 10788608
+```
