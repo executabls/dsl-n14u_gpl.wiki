@@ -23,6 +23,8 @@ Kernel  | Linux 2.6.22.15
 Additional chips | Ralink RT63087N (xdsl)
 Power | AC Input: 100-240V (50-60HZ), DC Output: 12 V/1 A
 
+![uname -a](https://camo.githubusercontent.com/acd7b755cca0867e3fc85fccc9f190c906ec0d21/68747470733a2f2f692e696d6779756b6c652e636f6d2f323032302f30332f32312f4a61334a4d6a2e706e67)
+
 ## cat /proc/cpuinfo
 ```
 system type             : Ralink RT63365 SOC
